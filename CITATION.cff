@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite this simulation code if it helps your robot build."
+title: "Mechatronics Robot Software"
+version: "0.1.0"
+date-released: "2026-12-15"
+authors:
+  - name: "S M Abdul Mueid"
+license: MIT
